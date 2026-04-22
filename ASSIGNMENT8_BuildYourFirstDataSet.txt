@@ -1,0 +1,21 @@
+Dataset to understand the relationship between study hours and marks obtained by students.
+
+Dataset:
+Study Hours → Marks
+1 → 40
+2 → 50
+3 → 55
+4 → 65
+5 → 70
+6 → 75
+7 → 85
+8 → 90
+
+Features and Labels:
+Feature (Input): Study Hours
+Label (Output): Marks
+
+Prediction Relationship:
+There is a positive linear relationship between study hours and marks. As the number of study hours increases, the marks also increase. This indicates that more study time leads to better academic performance.
+
+This dataset can be used to train a simple machine learning model such as Linear Regression to predict marks based on study hours.
